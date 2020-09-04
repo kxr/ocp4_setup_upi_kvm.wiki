@@ -261,6 +261,7 @@ Three new storage classes should be created
 ~~~
 oc get sc
 ~~~
+
 ~~~
 # oc get sc
 NAME                          PROVISIONER                             RECLAIMPOLICY   VOLUMEBINDINGMODE      ALLOWVOLUMEEXPANSION   AGE
