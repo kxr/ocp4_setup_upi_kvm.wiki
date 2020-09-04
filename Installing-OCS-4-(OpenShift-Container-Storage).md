@@ -251,6 +251,7 @@ spec:
       requests: {}
       limits: {}
 EOF
+~~~
 
 Wait for pods in `openshift-storage` to get ready
 ~~~
