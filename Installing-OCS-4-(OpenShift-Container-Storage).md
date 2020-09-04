@@ -251,3 +251,22 @@ spec:
       requests: {}
       limits: {}
 EOF
+
+Wait for pods in `openshift-storage` to get ready
+~~~
+watch oc get pods -n openshift-storage
+~~~
+
+Three new storage classes should be created
+~~~
+oc get sc
+~~~
+~~~
+# oc get sc
+NAME                          PROVISIONER                             RECLAIMPOLICY   VOLUMEBINDINGMODE      ALLOWVOLUMEEXPANSION   AGE
+lo-blk                        kubernetes.io/no-provisioner            Delete          WaitForFirstConsumer   false                  18m
+lo-fs                         kubernetes.io/no-provisioner            Delete          WaitForFirstConsumer   false                  19m
+ocs-storagecluster-ceph-rbd   openshift-storage.rbd.csi.ceph.com      Delete          Immediate              false                  15m
+ocs-storagecluster-cephfs     openshift-storage.cephfs.csi.ceph.com   Delete          Immediate              false                  15m
+openshift-storage.noobaa.io   openshift-storage.noobaa.io/obc         Delete          Immediate              false                  3m2s
+~~~
