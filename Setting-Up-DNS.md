@@ -25,7 +25,7 @@ You can either use NetworkManager's built-in dnsmasq or setup a separate dnsmasq
       eno4         251ee987-436c-3ab0-a907-66861f9dc575  ethernet  --    
       ```
 
-    - Enable NetworkManager's dnsmaq:
+    - Enable NetworkManager's dnsmasq:
 
       ```
       echo -e "[main]\ndns=dnsmasq" > /etc/NetworkManager/conf.d/nm-dns.conf
