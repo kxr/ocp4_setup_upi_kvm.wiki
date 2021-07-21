@@ -1,5 +1,5 @@
 ### Virtualization Support
-- Make sure are running the script on a physical host that supports virtualization.
+- Make sure you are running this script on a physical host that supports virtualization.
 - Make sure Virtualization is enabled for the CPU(s) in the bios settings of the host. You can check the status by running:
   ```
   lscpu | grep Virtualization:
