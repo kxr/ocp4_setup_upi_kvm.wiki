@@ -51,13 +51,13 @@ You can either use NetworkManager's built-in dnsmasq or setup a separate dnsmasq
       For Red Hat based distributions like RHEL or Fedora you can install dnsmaq using yum:
     
       ```
-      yum -y install dnmasq
+      yum -y install dnsmasq
       ```
 
       For Ubuntu/Debian based distributions you can install dnsmasq using apg-get:
     
       ```
-      apt-get -y install dnmasq
+      apt-get -y install dnsmasq
       ```
 
     - To avoid any conflicts, limit dnsmasq to only bind/listen on localhost/127.0.0.1 interface. You can do this by:
